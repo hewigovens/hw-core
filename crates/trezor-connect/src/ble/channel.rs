@@ -8,7 +8,7 @@ use crate::thp::backend::{BackendError, BackendResult};
 pub(super) enum NoiseBackend {}
 
 impl trezor_thp::Backend for NoiseBackend {
-    type DH = trezor_noise_rust_crypto::X25519;
+    type DH = super::noise_dh::X25519;
     type Cipher = trezor_noise_rust_crypto::Aes256Gcm;
     type Hash = trezor_noise_rust_crypto::Sha256;
 

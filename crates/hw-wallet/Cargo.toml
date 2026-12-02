@@ -26,7 +26,7 @@ thiserror = { workspace = true }
 tokio = { workspace = true, features = ["time"] }
 trezor-connect = { workspace = true, features = ["ble"] }
 tracing = { workspace = true }
-ed25519-dalek = { version = "2.2", default-features = false, features = ["std"] }
+ed25519-dalek = { version = "3", default-features = false }
 
 [dev-dependencies]
 ledger-connect = { workspace = true, features = ["test-support"] }
