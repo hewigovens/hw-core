@@ -51,10 +51,7 @@ fn main() -> Result<()> {
         languages: vec![TargetLanguage::Swift],
         source: lib_path.clone(),
         out_dir: swift_out,
-        config_override: None,
-        format: false,
-        crate_filter: None,
-        metadata_no_deps: false,
+        ..GenerateOptions::default()
     })
     .context("generating Swift bindings")?;
 
@@ -62,10 +59,7 @@ fn main() -> Result<()> {
         languages: vec![TargetLanguage::Kotlin],
         source: lib_path,
         out_dir: kotlin_out,
-        config_override: None,
-        format: false,
-        crate_filter: None,
-        metadata_no_deps: false,
+        ..GenerateOptions::default()
     })
     .context("generating Kotlin bindings")?;
 
