@@ -17,6 +17,9 @@ use crate::thp::types::CancelHandle;
 pub(super) const SESSION_ID: u8 = 0;
 const MAX_BUSY_BACKOFF_MS: u64 = 500;
 
+/// Whether another resend fits under the spec's `MAX_RETRANSMISSION_COUNT`. `trezor-thp` does
+/// not cap `message_retransmit`, so the pump applies this bound to both ACK timeouts and
+/// `TransportBusy` resends; otherwise a device that keeps answering busy never fails the request.
 fn can_retransmit(retry: Option<u8>) -> bool {
     retry.is_some_and(|r| r.saturating_add(1) < MAX_RETRANSMISSION_COUNT)
 }
