@@ -7,7 +7,6 @@ mod errors;
 mod ethereum;
 mod link;
 mod nfc;
-mod noise_dh;
 mod pairing;
 mod signing;
 mod thp_backend;
