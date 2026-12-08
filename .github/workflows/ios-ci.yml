@@ -24,7 +24,7 @@ jobs:
           targets: aarch64-apple-ios
       - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4
       - name: Set up mbx build cache
-        uses: jdx/mr-boxington-action@47ce49b32025d93a7a2f4570815afaa2b7092240 # v1.7.2
+        uses: jdx/mr-boxington-action@03efec5a4a796908e6d590288858f9781069173b # v1.8.1
         with:
           cache-key-suffix: ios
 
