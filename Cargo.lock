@@ -2588,9 +2588,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.151"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -3095,7 +3095,6 @@ dependencies = [
  "thp-proto",
  "tokio",
  "tracing",
- "trezor-noise-protocol",
  "trezor-noise-rust-crypto",
  "trezor-thp",
  "unicode-normalization",
@@ -3113,13 +3112,14 @@ dependencies = [
 
 [[package]]
 name = "trezor-noise-rust-crypto"
-version = "0.6.2"
+version = "0.6.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "494b0b105a9adfbda1f44aadb927b1e9e73ed95c8786b5b142d1a1030406df9a"
+checksum = "ce6fa38ce6f2867aca9eddb75b9f7b56fa9f0257f8d0116da0b9835b9a324c97"
 dependencies = [
  "aes-gcm",
  "sha2 0.10.9",
  "trezor-noise-protocol",
+ "x25519-dalek",
  "zeroize",
 ]
 
@@ -3647,6 +3647,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e7e8131a03190127fb2263afc72b322ecadae46b6ff8c6f399ff5d02f5559af6"
 dependencies = [
  "curve25519-dalek",
+ "getrandom",
  "rand_core",
  "zeroize",
 ]
