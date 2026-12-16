@@ -1688,9 +1688,9 @@ dependencies = [
 
 [[package]]
 name = "ledger_bitcoin_client"
-version = "0.7.0"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bb76a467b0146b3947edd9659e56f2a836f5d1736f7e116b847f1738d86f0cb"
+checksum = "5034367dd194606b5f993004da041657516dabbb85a478eabe99c81a3e83068b"
 dependencies = [
  "async-trait",
  "bitcoin",
